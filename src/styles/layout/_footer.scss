@@ -1,0 +1,29 @@
+@use '../_index' as ui;
+
+.footer {
+  grid-area: footer;
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: var(--space-5);
+  display: grid;
+  gap: var(--space-4);
+  font-size: 0.9rem;
+  color: var(--fg-muted);
+
+  @include ui.up(md) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  &__title {
+    font-size: 0.95rem;
+    margin-bottom: var(--space-2);
+    color: var(--fg);
+  }
+
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+}

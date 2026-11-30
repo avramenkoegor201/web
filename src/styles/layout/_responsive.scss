@@ -1,0 +1,8 @@
+@use '../_index' as ui;
+
+@media (max-width: 767px) {
+  .sidenav {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}

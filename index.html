@@ -1,159 +1,89 @@
-<!doctype html>
-<html lang="uk">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Лабораторна № 5 — Головна</title>
-    <link rel="icon" href="assets/images/favicon.ico" />
-    <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-<div class="layout">
-    <header class="header">
-        <h1 class="header__title">Лабораторна № 5</h1>
-        <nav class="nav" aria-label="Головна навігація">
-            <ul class="nav__list">
-                <li class="nav__item">
-                    <a class="nav__link" href="index.html" aria-current="page">Головна</a>
-                </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="about.html">Про нас</a>
-                </li>
-                <li class="nav__item nav__item--right">
-                    <a class="nav__link nav__link--cta" href="contacts.html">Контакти</a>
-                </li>
-            </ul>
-        </nav>
-    </header>
+{{#> layout pageTitle="Головна" studentGroup="6.1214-пі-2" studentEmail="avramenkoegor201@gmail.com" }}
+<section class="news dark:bg-blue-900">
+    <h2 class="news__title">Останні новини</h2>
+    <div class="news__list">
 
-    <aside class="sidenav">
-        <section class="sidenav__section">
-            <h2 class="sidenav__title">Корисні посилання</h2>
-            <ul class="sidenav__list">
-                <li class="sidenav__item">
-                    <a class="sidenav__link" href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a>
-                </li>
-            </ul>
-        </section>
-
-        <section class="sidenav__section">
-            <h2 class="sidenav__title">Цінності</h2>
-            <ul class="sidenav__list">
-                <li class="sidenav__item">Якість коду та прозорість</li>
-                <li class="sidenav__item">Навчання через практику</li>
-                <li class="sidenav__item">Комунікація та підтримка</li>
-            </ul>
-        </section>
-
-        <section class="sidenav__section">
-            <h2 class="sidenav__title">Соціальні мережі</h2>
-            <ul class="sidenav__list">
-                <li class="sidenav__item"><a class="sidenav__link" href="#">Facebook</a></li>
-                <li class="sidenav__item"><a class="sidenav__link" href="#">Instagram</a></li>
-                <li class="sidenav__item"><a class="sidenav__link" href="#">LinkedIn</a></li>
-            </ul>
-        </section>
-    </aside>
-
-    <main class="main">
-        <section class="news">
-            <h2 class="news__title">Останні новини</h2>
-
-            <div class="news__list">
-                <article class="news-card">
-                    <figure class="news-card__media media">
-                        <picture>
-                            <source type="image/avif" srcset="assets/images/placeholder.avif" />
-                            <source type="image/webp" srcset="assets/images/placeholder.webp" />
-                            <img
-                                    src="assets/images/placeholder.jpg"
-                                    alt="Старт навчального веб-проєкту"
-                                    class="media__img"
-                                    width="640"
-                                    height="360"
-                                    loading="lazy"
-                                    decoding="async"
-                            />
-                        </picture>
-                    </figure>
-                    <h3 class="news-card__title">Старт навчального веб-проєкту</h3>
-                    <p class="news-card__excerpt">
-                        Група розпочала роботу над веб-проєктом, який охопить HTML, CSS, JS та React...
-                    </p>
-                    <div class="news-card__meta">
-                        <time class="news-card__date" datetime="2025-09-10">10 вер 2025</time>
-                        <a class="btn" href="#">Читати далі</a>
-                    </div>
-                </article>
-
-                <article class="news-card">
-                    <figure class="news-card__media media">
-                        <picture>
-                            <source type="image/avif" srcset="assets/images/placeholder.avif" />
-                            <source type="image/webp" srcset="assets/images/placeholder.webp" />
-                            <img
-                                    src="assets/images/placeholder.jpg"
-                                    alt="Flexbox + Grid: практика"
-                                    class="media__img"
-                                    width="640"
-                                    height="360"
-                                    loading="lazy"
-                                    decoding="async"
-                            />
-                        </picture>
-                    </figure>
-                    <h3 class="news-card__title">Flexbox + Grid: практика</h3>
-                    <p class="news-card__excerpt">
-                        На четвертій лекції розберемо одновимірний та двовимірний лейаути з практикою...
-                    </p>
-                    <div class="news-card__meta">
-                        <time class="news-card__date" datetime="2025-09-12">12 вер 2025</time>
-                        <a class="btn" href="#">Читати далі</a>
-                    </div>
-                </article>
-
-                <article class="news-card">
-                    <figure class="news-card__media media">
-                        <picture>
-                            <source type="image/avif" srcset="assets/images/placeholder.avif" />
-                            <source type="image/webp" srcset="assets/images/placeholder.webp" />
-                            <img
-                                    src="assets/images/placeholder.jpg"
-                                    alt="React"
-                                    class="media__img"
-                                    width="640"
-                                    height="360"
-                                    loading="lazy"
-                                    decoding="async"
-                            />
-                        </picture>
-                    </figure>
-                    <h3 class="news-card__title">React</h3>
-                    <p class="news-card__excerpt">
-                        Заплановано вивчення основ React...
-                    </p>
-                    <div class="news-card__meta">
-                        <time class="news-card__date" datetime="2025-09-15">15 вер 2025</time>
-                        <a class="btn" href="#">Читати далі</a>
-                    </div>
-                </article>
+        <!-- 1-ша картка: переверстана на класи Tailwind та @apply -->
+        <article class="card">
+            <figure class="news-card__media media">
+                <picture>
+                    <source type="image/avif" srcset="/assets/images/placeholder.avif">
+                    <source type="image/webp" srcset="/assets/images/placeholder.webp">
+                    <img
+                            src="/assets/images/placeholder.jpg"
+                            alt="Старт навчального веб-проєкту"
+                            class="media__img"
+                            width="640"
+                            height="360"
+                            loading="lazy"
+                            decoding="async"
+                    />
+                </picture>
+            </figure>
+            <h3 class="news-card__title text-[1.1rem] leading-tight">Старт навчального веб-проєкту</h3>
+            <p class="news-card__excerpt text-[color:var(--fg-muted)]">
+                Група розпочала роботу над веб-проєктом, який охопить HTML, CSS, JS та React...
+            </p>
+            <div class="card__meta bg-white dark:bg-[color-mix(in_srgb,var(--surface)_92%,#fff_8%)]">
+                <time class="news-card__date text-[color:var(--fg-muted)] text-[.95rem]">10 вер 2025</time>
+                <a href="#" class="btn-brand">Читати далі</a>
             </div>
-        </section>
-    </main>
+        </article>
 
-    <footer class="footer">
-        <div class="footer__inner">
-            <p class="footer__text">© 2025 Група <strong>6.1214-пі-2</strong></p>
-            <address class="footer__contacts" aria-label="Наші контакти">
-                <h3 class="footer__contacts-title">Наші контакти</h3>
-                <ul class="footer__contacts-list">
-                    <li>Email: <a class="footer__contacts-link" href="mailto:avramenkoegor201@gmail.com">avramenkoegor201@gmail.com</a></li>
-                    <li>Телефон: +38 (050) 111-22-33</li>
-                    <li>Адреса: Запоріжжя, вул. Університетська, 66Б</li>
-                </ul>
-            </address>
-        </div>
-    </footer>
-</div>
-</body>
-</html>
+        <!-- 2-га картка: залишається на старих SCSS-класах для порівняння -->
+        <article class="news-card">
+            <figure class="news-card__media media">
+                <picture>
+                    <source type="image/avif" srcset="/assets/images/placeholder.avif">
+                    <source type="image/webp" srcset="/assets/images/placeholder.webp">
+                    <img
+                            src="/assets/images/placeholder.jpg"
+                            alt="Flexbox + Grid: практика"
+                            class="media__img"
+                            width="640"
+                            height="360"
+                            loading="lazy"
+                            decoding="async"
+                    />
+                </picture>
+            </figure>
+            <h3 class="news-card__title">Flexbox + Grid: практика</h3>
+            <p class="news-card__excerpt">
+                На четвертій лекції розберемо одновимірний та двовимірний лейаути з практикою...
+            </p>
+            <div class="news-card__meta">
+                <time class="news-card__date">12 вер 2025</time>
+                <a href="#" class="news-card__btn">Читати далі</a>
+            </div>
+        </article>
+
+        <!-- 3-тя картка: залишається на старих SCSS-класах для порівняння -->
+        <article class="news-card">
+            <figure class="news-card__media media">
+                <picture>
+                    <source type="image/avif" srcset="/assets/images/placeholder.avif">
+                    <source type="image/webp" srcset="/assets/images/placeholder.webp">
+                    <img
+                            src="/assets/images/placeholder.jpg"
+                            alt="React"
+                            class="media__img"
+                            width="640"
+                            height="360"
+                            loading="lazy"
+                            decoding="async"
+                    />
+                </picture>
+            </figure>
+            <h3 class="news-card__title">React</h3>
+            <p class="news-card__excerpt">
+                Заплановано вивчення основ React...
+            </p>
+            <div class="news-card__meta">
+                <time class="news-card__date">15 вер 2025</time>
+                <a href="#" class="news-card__btn">Читати далі</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+{{/layout}}

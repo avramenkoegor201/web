@@ -1,0 +1,16 @@
+@use 'sass:math';
+@use 'sass:map';
+
+@function rem($px, $base: 16) {
+  @if math.is-unitless($px) {
+    @return math.div($px, $base) * 1rem;
+  }
+  @return math.div(math.div($px, ($px * 0 + 1)), $base) * 1rem;
+}
+
+@function em($px, $base: 16) {
+  @if math.is-unitless($px) {
+    @return math.div($px, $base) * 1em;
+  }
+  @return math.div(math.div($px, ($px * 0 + 1)), $base) * 1em;
+}
