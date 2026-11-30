@@ -1,0 +1,41 @@
+.header {
+  grid-area: header;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-4) var(--space-5);
+
+  &__top {
+    margin-bottom: var(--space-3);
+  }
+
+  &__title {
+    font-size: 1.75rem;
+    color: var(--fg);
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+  }
+}
+
+.nav {
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
+  &__link {
+    font-weight: 600;
+    color: var(--fg);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--brand);
+    }
+  }
+}

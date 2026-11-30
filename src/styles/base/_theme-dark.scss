@@ -1,0 +1,23 @@
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #f3f4f6;
+    --fg-muted: #9ca3af;
+    --bg: #0b1120;
+    --surface: #111827;
+    --border: #1f2937;
+    --brand: #93c5fd;
+    --brand-600: #bfdbfe;
+    --brand-100: #1e3a8a;
+  }
+}
+
+html.dark {
+  --fg: #f3f4f6;
+  --fg-muted: #9ca3af;
+  --bg: #0b1120;
+  --surface: #111827;
+  --border: #1f2937;
+  --brand: #93c5fd;
+  --brand-600: #bfdbfe;
+  --brand-100: #1e3a8a;
+}
