@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    {{> head }}
+    {{> head pageTitle=pageTitle}}
 </head>
-<body>
+<body data-page="{{pageCode}}">
 <div class="layout">
-    {{> header }}
-    {{> aside }}
+    {{> header}}
+    {{> aside}}
     <main class="main">
-        {{> @partial-block }}
+        {{> @partial-block}}
     </main>
-    {{> footer }}
+    {{> footer studentGroup=studentGroup studentEmail=studentEmail}}
 </div>
 <script type="module" src="/src/main.js"></script>
 </body>
